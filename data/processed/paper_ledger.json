@@ -1,671 +1,671 @@
 {
-  "cash": 134874.85566813583,
+  "cash": 125030.55031284543,
   "starting_capital": 1000000.0,
   "positions": {
     "SCI": {
       "symbol": "SCI",
-      "quantity": 36,
-      "avg_price": 299.01229394650926,
+      "quantity": 40,
+      "avg_price": 293.99906504013956,
       "entry_date": "2026-07-01",
-      "last_price": 249.22000122070312
+      "last_price": 248.8800048828125
     },
     "ZFCVINDIA": {
       "symbol": "ZFCVINDIA",
       "quantity": 4,
       "avg_price": 2375.2249755859375,
       "entry_date": "2026-07-01",
-      "last_price": 2321.199951171875
+      "last_price": 2138.199951171875
     },
     "IOB": {
       "symbol": "IOB",
-      "quantity": 322,
-      "avg_price": 34.11035814629145,
+      "quantity": 324,
+      "avg_price": 34.08949173515531,
       "entry_date": "2026-07-01",
-      "last_price": 30.920000076293945
+      "last_price": 30.729999542236328
     },
     "ITC": {
       "symbol": "ITC",
-      "quantity": 34,
+      "quantity": 32,
       "avg_price": 287.9864798880912,
       "entry_date": "2026-07-01",
-      "last_price": 310.54998779296875
+      "last_price": 303.5
     },
     "JSWSTEEL": {
       "symbol": "JSWSTEEL",
       "quantity": 7,
       "avg_price": 1223.800048828125,
       "entry_date": "2026-07-01",
-      "last_price": 1332.4000244140625
+      "last_price": 1322.5
     },
     "LUPIN": {
       "symbol": "LUPIN",
       "quantity": 4,
       "avg_price": 2399.60009765625,
       "entry_date": "2026-07-01",
-      "last_price": 2111.0
+      "last_price": 2136.60009765625
     },
     "HBLENGINE": {
       "symbol": "HBLENGINE",
-      "quantity": 11,
-      "avg_price": 795.6400024414063,
+      "quantity": 13,
+      "avg_price": 786.6646155724159,
       "entry_date": "2026-07-01",
-      "last_price": 738.25
+      "last_price": 737.2999877929688
     },
     "GESHIP": {
       "symbol": "GESHIP",
       "quantity": 6,
       "avg_price": 1405.2857317243304,
       "entry_date": "2026-07-01",
-      "last_price": 1559.9000244140625
+      "last_price": 1662.199951171875
     },
     "TATAINVEST": {
       "symbol": "TATAINVEST",
-      "quantity": 17,
+      "quantity": 15,
       "avg_price": 649.7106525196749,
       "entry_date": "2026-07-01",
-      "last_price": 594.3499755859375
+      "last_price": 636.3499755859375
     },
     "NATIONALUM": {
       "symbol": "NATIONALUM",
-      "quantity": 29,
-      "avg_price": 333.31206854458514,
+      "quantity": 32,
+      "avg_price": 330.6156234741211,
       "entry_date": "2026-07-01",
-      "last_price": 313.25
+      "last_price": 304.54998779296875
     },
     "INFY": {
       "symbol": "INFY",
       "quantity": 8,
       "avg_price": 1038.6333550347222,
       "entry_date": "2026-07-01",
-      "last_price": 1184.4000244140625
+      "last_price": 1156.0
     },
     "ACUTAAS": {
       "symbol": "ACUTAAS",
       "quantity": 2,
       "avg_price": 3535.9667154947915,
       "entry_date": "2026-07-01",
-      "last_price": 4085.0
+      "last_price": 4135.0
     },
     "TCS": {
       "symbol": "TCS",
       "quantity": 3,
       "avg_price": 2068.10009765625,
       "entry_date": "2026-07-01",
-      "last_price": 2600.199951171875
+      "last_price": 2522.300048828125
     },
     "VEDL": {
       "symbol": "VEDL",
-      "quantity": 38,
-      "avg_price": 275.18947962710735,
+      "quantity": 41,
+      "avg_price": 272.5341514029154,
       "entry_date": "2026-07-01",
-      "last_price": 262.0
+      "last_price": 238.89999389648438
     },
     "HINDZINC": {
       "symbol": "HINDZINC",
-      "quantity": 17,
-      "avg_price": 528.7000122070312,
+      "quantity": 18,
+      "avg_price": 529.5833435058594,
       "entry_date": "2026-07-01",
-      "last_price": 542.0
+      "last_price": 544.5999755859375
     },
     "NAM-INDIA": {
       "symbol": "NAM-INDIA",
-      "quantity": 9,
-      "avg_price": 1196.288845486111,
+      "quantity": 10,
+      "avg_price": 1171.8599609375,
       "entry_date": "2026-07-01",
-      "last_price": 990.1500244140625
+      "last_price": 952.0
     },
     "ABSLAMC": {
       "symbol": "ABSLAMC",
-      "quantity": 11,
+      "quantity": 10,
       "avg_price": 1104.4909446022727,
       "entry_date": "2026-07-01",
-      "last_price": 885.7000122070312
+      "last_price": 917.75
     },
     "MCX": {
       "symbol": "MCX",
       "quantity": 2,
       "avg_price": 2923.199951171875,
       "entry_date": "2026-07-01",
-      "last_price": 4100.7001953125
-    },
-    "MMTC": {
-      "symbol": "MMTC",
-      "quantity": 180,
-      "avg_price": 66.00005560980904,
-      "entry_date": "2026-07-01",
-      "last_price": 53.9900016784668
-    },
-    "NATCOPHARM": {
-      "symbol": "NATCOPHARM",
-      "quantity": 12,
-      "avg_price": 914.1541646321615,
-      "entry_date": "2026-07-01",
-      "last_price": 804.3499755859375
+      "last_price": 3930.0
     },
     "CUMMINSIND": {
       "symbol": "CUMMINSIND",
       "quantity": 2,
       "avg_price": 5114.25,
       "entry_date": "2026-07-01",
-      "last_price": 4283.7998046875
+      "last_price": 4282.0
     },
     "CAPLIPOINT": {
       "symbol": "CAPLIPOINT",
-      "quantity": 3,
-      "avg_price": 2538.199951171875,
+      "quantity": 4,
+      "avg_price": 2412.0999755859375,
       "entry_date": "2026-07-01",
-      "last_price": 2049.5
+      "last_price": 2033.800048828125
     },
     "DELHIVERY": {
       "symbol": "DELHIVERY",
-      "quantity": 22,
+      "quantity": 21,
       "avg_price": 494.53748830159503,
       "entry_date": "2026-07-01",
-      "last_price": 464.79998779296875
+      "last_price": 458.79998779296875
     },
     "HDFCAMC": {
       "symbol": "HDFCAMC",
       "quantity": 3,
       "avg_price": 2656.2000732421875,
       "entry_date": "2026-07-01",
-      "last_price": 2592.300048828125
+      "last_price": 2606.0
     },
     "TATAELXSI": {
       "symbol": "TATAELXSI",
       "quantity": 2,
       "avg_price": 3482.4000651041665,
       "entry_date": "2026-07-01",
-      "last_price": 3905.199951171875
+      "last_price": 3835.0
     },
     "IGIL": {
       "symbol": "IGIL",
-      "quantity": 23,
+      "quantity": 20,
       "avg_price": 357.9350067138672,
       "entry_date": "2026-07-01",
-      "last_price": 426.79998779296875
+      "last_price": 493.75
     },
     "HONASA": {
       "symbol": "HONASA",
-      "quantity": 20,
+      "quantity": 18,
       "avg_price": 469.5,
       "entry_date": "2026-07-01",
-      "last_price": 484.04998779296875
+      "last_price": 538.9000244140625
     },
     "ANTHEM": {
       "symbol": "ANTHEM",
-      "quantity": 11,
+      "quantity": 9,
       "avg_price": 779.5817982066761,
       "entry_date": "2026-07-01",
-      "last_price": 958.1500244140625
+      "last_price": 1015.2999877929688
     },
     "POWERGRID": {
       "symbol": "POWERGRID",
-      "quantity": 36,
-      "avg_price": 286.46487509237755,
+      "quantity": 37,
+      "avg_price": 285.91177036015114,
       "entry_date": "2026-07-01",
-      "last_price": 279.75
+      "last_price": 266.0
     },
     "JSWCEMENT": {
       "symbol": "JSWCEMENT",
-      "quantity": 77,
+      "quantity": 75,
       "avg_price": 133.7952369867369,
       "entry_date": "2026-07-01",
-      "last_price": 131.17999267578125
+      "last_price": 131.75
     },
     "GLAXO": {
       "symbol": "GLAXO",
       "quantity": 3,
       "avg_price": 2415.800048828125,
       "entry_date": "2026-07-01",
-      "last_price": 2831.800048828125
+      "last_price": 2884.300048828125
     },
     "CARTRADE": {
       "symbol": "CARTRADE",
       "quantity": 3,
       "avg_price": 2742.0,
       "entry_date": "2026-07-01",
-      "last_price": 2536.199951171875
+      "last_price": 2505.60009765625
     },
     "SCHAEFFLER": {
       "symbol": "SCHAEFFLER",
       "quantity": 2,
       "avg_price": 4107.0,
       "entry_date": "2026-07-01",
-      "last_price": 3541.60009765625
+      "last_price": 3780.89990234375
     },
     "ANANDRATHI": {
       "symbol": "ANANDRATHI",
       "quantity": 4,
       "avg_price": 1989.699951171875,
       "entry_date": "2026-07-01",
-      "last_price": 2440.0
+      "last_price": 2420.0
     },
     "WIPRO": {
       "symbol": "WIPRO",
-      "quantity": 47,
-      "avg_price": 173.5540675793664,
+      "quantity": 51,
+      "avg_price": 175.08080771215813,
       "entry_date": "2026-07-01",
-      "last_price": 193.55999755859375
+      "last_price": 193.02000427246094
     },
     "UCOBANK": {
       "symbol": "UCOBANK",
-      "quantity": 418,
+      "quantity": 403,
       "avg_price": 26.83665032820268,
       "entry_date": "2026-07-01",
-      "last_price": 24.190000534057617
+      "last_price": 24.719999313354492
     },
     "IDBI": {
       "symbol": "IDBI",
-      "quantity": 121,
-      "avg_price": 83.86620160567858,
+      "quantity": 131,
+      "avg_price": 83.25580474620557,
       "entry_date": "2026-07-01",
-      "last_price": 77.18000030517578
+      "last_price": 75.87000274658203
     },
     "HEROMOTOCO": {
       "symbol": "HEROMOTOCO",
       "quantity": 1,
       "avg_price": 4867.10009765625,
       "entry_date": "2026-07-01",
-      "last_price": 5410.5
+      "last_price": 5352.0
     },
     "EICHERMOT": {
       "symbol": "EICHERMOT",
       "quantity": 1,
       "avg_price": 7250.0,
       "entry_date": "2026-07-01",
-      "last_price": 7629.0
+      "last_price": 8100.0
     },
     "INDIANB": {
       "symbol": "INDIANB",
-      "quantity": 11,
+      "quantity": 10,
       "avg_price": 815.0999755859375,
       "entry_date": "2026-07-01",
-      "last_price": 961.1500244140625
+      "last_price": 921.0
     },
     "NTPC": {
       "symbol": "NTPC",
-      "quantity": 29,
-      "avg_price": 355.8799997965495,
+      "quantity": 30,
+      "avg_price": 354.85066646999786,
       "entry_date": "2026-07-01",
-      "last_price": 335.3500061035156
-    },
-    "BANKINDIA": {
-      "symbol": "BANKINDIA",
-      "quantity": 70,
-      "avg_price": 144.51611751980252,
-      "entry_date": "2026-07-01",
-      "last_price": 145.0
+      "last_price": 325.0
     },
     "CAMS": {
       "symbol": "CAMS",
       "quantity": 13,
       "avg_price": 785.9643031529018,
       "entry_date": "2026-07-01",
-      "last_price": 735.4500122070312
+      "last_price": 721.7999877929688
     },
     "DLF": {
       "symbol": "DLF",
-      "quantity": 13,
+      "quantity": 12,
       "avg_price": 658.2000122070312,
       "entry_date": "2026-07-01",
-      "last_price": 755.0
+      "last_price": 794.9000244140625
     },
     "INDGN": {
       "symbol": "INDGN",
-      "quantity": 15,
+      "quantity": 14,
       "avg_price": 514.4500122070312,
       "entry_date": "2026-07-01",
-      "last_price": 614.5999755859375
+      "last_price": 671.5499877929688
     },
     "NESTLEIND": {
       "symbol": "NESTLEIND",
       "quantity": 7,
       "avg_price": 1443.17138671875,
       "entry_date": "2026-07-01",
-      "last_price": 1297.800048828125
+      "last_price": 1286.5999755859375
     },
     "NLCINDIA": {
       "symbol": "NLCINDIA",
-      "quantity": 41,
-      "avg_price": 301.5495121653487,
+      "quantity": 43,
+      "avg_price": 298.25604673873545,
       "entry_date": "2026-07-01",
-      "last_price": 234.1699981689453
-    },
-    "PNB": {
-      "symbol": "PNB",
-      "quantity": 78,
-      "avg_price": 106.91000366210938,
-      "entry_date": "2026-07-01",
-      "last_price": 149.5
+      "last_price": 230.74000549316406
     },
     "CYIENT": {
       "symbol": "CYIENT",
       "quantity": 8,
       "avg_price": 879.4500122070312,
       "entry_date": "2026-07-01",
-      "last_price": 1208.800048828125
+      "last_price": 1225.800048828125
     },
     "SAIL": {
       "symbol": "SAIL",
-      "quantity": 56,
-      "avg_price": 168.57088824680872,
+      "quantity": 61,
+      "avg_price": 168.00360182465099,
       "entry_date": "2026-07-01",
-      "last_price": 169.58999633789062
+      "last_price": 161.64999389648438
     },
     "SBIN": {
       "symbol": "SBIN",
-      "quantity": 9,
+      "quantity": 8,
       "avg_price": 1042.2399780273438,
       "entry_date": "2026-07-01",
-      "last_price": 1164.5
+      "last_price": 1133.5
     },
     "COALINDIA": {
       "symbol": "COALINDIA",
-      "quantity": 23,
-      "avg_price": 435.86865455516863,
+      "quantity": 25,
+      "avg_price": 432.3671626790364,
       "entry_date": "2026-07-01",
-      "last_price": 390.95001220703125
-    },
-    "GMDCLTD": {
-      "symbol": "GMDCLTD",
-      "quantity": 22,
-      "avg_price": 573.6090753728694,
-      "entry_date": "2026-07-01",
-      "last_price": 462.6499938964844
+      "last_price": 392.1000061035156
     },
     "AJANTPHARM": {
       "symbol": "AJANTPHARM",
       "quantity": 2,
       "avg_price": 3345.300048828125,
       "entry_date": "2026-07-01",
-      "last_price": 3344.0
+      "last_price": 3329.60009765625
     },
     "AIAENG": {
       "symbol": "AIAENG",
-      "quantity": 2,
-      "avg_price": 4800.0,
+      "quantity": 3,
+      "avg_price": 4299.799967447917,
       "entry_date": "2026-07-01",
-      "last_price": 3136.39990234375
+      "last_price": 3299.39990234375
     },
     "INDIAMART": {
       "symbol": "INDIAMART",
       "quantity": 6,
       "avg_price": 1846.000020345052,
       "entry_date": "2026-07-01",
-      "last_price": 1542.9000244140625
+      "last_price": 1548.199951171875
     },
     "TMCV": {
       "symbol": "TMCV",
       "quantity": 23,
       "avg_price": 438.92173966117525,
       "entry_date": "2026-07-01",
-      "last_price": 429.0
+      "last_price": 420.25
     },
     "BEL": {
       "symbol": "BEL",
-      "quantity": 24,
+      "quantity": 23,
       "avg_price": 412.9376689941406,
       "entry_date": "2026-07-01",
-      "last_price": 410.6499938964844
+      "last_price": 417.5
     },
     "IEX": {
       "symbol": "IEX",
-      "quantity": 86,
-      "avg_price": 121.42695684018342,
+      "quantity": 90,
+      "avg_price": 120.92131444958672,
       "entry_date": "2026-07-01",
-      "last_price": 109.31999969482422
+      "last_price": 110.05000305175781
     },
     "TRAVELFOOD": {
       "symbol": "TRAVELFOOD",
       "quantity": 8,
       "avg_price": 1322.862548828125,
       "entry_date": "2026-07-01",
-      "last_price": 1131.800048828125
+      "last_price": 1120.9000244140625
     },
     "CHENNPETRO": {
       "symbol": "CHENNPETRO",
-      "quantity": 6,
-      "avg_price": 1134.0999755859375,
+      "quantity": 7,
+      "avg_price": 1153.6428397042412,
       "entry_date": "2026-07-01",
-      "last_price": 1316.0
+      "last_price": 1270.9000244140625
     },
     "YESBANK": {
       "symbol": "YESBANK",
-      "quantity": 614,
+      "quantity": 566,
       "avg_price": 21.856872974855502,
       "entry_date": "2026-07-01",
-      "last_price": 17.90999984741211
+      "last_price": 17.6200008392334
     },
     "BHEL": {
       "symbol": "BHEL",
-      "quantity": 23,
+      "quantity": 22,
       "avg_price": 401.8652290675951,
       "entry_date": "2026-07-01",
-      "last_price": 434.5
-    },
-    "HDFCBANK": {
-      "symbol": "HDFCBANK",
-      "quantity": 13,
-      "avg_price": 785.2571629115513,
-      "entry_date": "2026-07-01",
-      "last_price": 874.2999877929688
+      "last_price": 446.5
     },
     "INDUSTOWER": {
       "symbol": "INDUSTOWER",
-      "quantity": 24,
-      "avg_price": 383.5673076923077,
+      "quantity": 26,
+      "avg_price": 383.1390532544379,
       "entry_date": "2026-07-01",
-      "last_price": 379.20001220703125
+      "last_price": 378.0
     },
     "BSE": {
       "symbol": "BSE",
       "quantity": 2,
       "avg_price": 3612.4666341145835,
       "entry_date": "2026-07-01",
-      "last_price": 4052.60009765625
-    },
-    "CDSL": {
-      "symbol": "CDSL",
-      "quantity": 7,
-      "avg_price": 1350.800048828125,
-      "entry_date": "2026-07-01",
-      "last_price": 1478.0
-    },
-    "CCL": {
-      "symbol": "CCL",
-      "quantity": 10,
-      "avg_price": 1151.89501953125,
-      "entry_date": "2026-07-01",
-      "last_price": 980.2000122070312
-    },
-    "OBEROIRLTY": {
-      "symbol": "OBEROIRLTY",
-      "quantity": 5,
-      "avg_price": 1778.800048828125,
-      "entry_date": "2026-08-03",
-      "last_price": 1985.9000244140625
+      "last_price": 3970.0
     },
     "HAL": {
       "symbol": "HAL",
       "quantity": 1,
       "avg_price": 4780.0,
       "entry_date": "2026-09-01",
-      "last_price": 5274.2001953125
+      "last_price": 5460.0
     },
     "HINDCOPPER": {
       "symbol": "HINDCOPPER",
-      "quantity": 23,
-      "avg_price": 503.3739212699558,
+      "quantity": 24,
+      "avg_price": 499.2916742960612,
       "entry_date": "2026-09-01",
-      "last_price": 418.25
+      "last_price": 405.3999938964844
     },
     "ICICIBANK": {
       "symbol": "ICICIBANK",
       "quantity": 6,
       "avg_price": 1426.5,
       "entry_date": "2026-09-01",
-      "last_price": 1685.0999755859375
+      "last_price": 1650.0
     },
     "JPPOWER": {
       "symbol": "JPPOWER",
-      "quantity": 704,
-      "avg_price": 16.06478766419671,
+      "quantity": 765,
+      "avg_price": 15.823595442179764,
       "entry_date": "2026-09-01",
-      "last_price": 13.09000015258789
+      "last_price": 13.039999961853027
     },
     "DCMSHRIRAM": {
       "symbol": "DCMSHRIRAM",
-      "quantity": 10,
-      "avg_price": 1014.7299987792969,
+      "quantity": 11,
+      "avg_price": 1004.5227272727273,
       "entry_date": "2026-09-01",
-      "last_price": 903.1500244140625
-    },
-    "ABB": {
-      "symbol": "ABB",
-      "quantity": 1,
-      "avg_price": 7447.5,
-      "entry_date": "2026-09-01",
-      "last_price": 7313.0
-    },
-    "CEATLTD": {
-      "symbol": "CEATLTD",
-      "quantity": 2,
-      "avg_price": 3347.800048828125,
-      "entry_date": "2026-09-01",
-      "last_price": 3455.60009765625
+      "last_price": 902.4500122070312
     },
     "CONCORDBIO": {
       "symbol": "CONCORDBIO",
-      "quantity": 15,
-      "avg_price": 712.206689453125,
+      "quantity": 17,
+      "avg_price": 695.4764906939338,
       "entry_date": "2026-09-01",
-      "last_price": 596.7999877929688
+      "last_price": 570.0
     },
     "NMDC": {
       "symbol": "NMDC",
-      "quantity": 138,
-      "avg_price": 73.41883839040563,
+      "quantity": 146,
+      "avg_price": 73.13561436901354,
       "entry_date": "2026-10-01",
-      "last_price": 69.58000183105469
-    },
-    "RECLTD": {
-      "symbol": "RECLTD",
-      "quantity": 33,
-      "avg_price": 295.3121152935606,
-      "entry_date": "2026-10-01",
-      "last_price": 305.0
+      "last_price": 68.25
     },
     "IPCALAB": {
       "symbol": "IPCALAB",
-      "quantity": 4,
-      "avg_price": 1951.300048828125,
+      "quantity": 5,
+      "avg_price": 1925.0600341796876,
       "entry_date": "2026-10-01",
-      "last_price": 1756.5999755859375
+      "last_price": 1820.0999755859375
     },
     "IOC": {
       "symbol": "IOC",
-      "quantity": 68,
-      "avg_price": 130.5,
+      "quantity": 70,
+      "avg_price": 130.80399998256138,
       "entry_date": "2026-10-01",
-      "last_price": 142.91000366210938
-    },
-    "ELGIEQUIP": {
-      "symbol": "ELGIEQUIP",
-      "quantity": 17,
-      "avg_price": 587.7411893956802,
-      "entry_date": "2026-10-01",
-      "last_price": 553.9000244140625
+      "last_price": 141.13999938964844
     },
     "LTM": {
       "symbol": "LTM",
       "quantity": 2,
       "avg_price": 4010.0,
       "entry_date": "2026-10-01",
-      "last_price": 4379.0
+      "last_price": 4234.0
     },
     "ATUL": {
       "symbol": "ATUL",
       "quantity": 1,
       "avg_price": 5073.0,
       "entry_date": "2026-11-02",
-      "last_price": 5290.0
+      "last_price": 5063.0
     },
     "FINCABLES": {
       "symbol": "FINCABLES",
       "quantity": 8,
       "avg_price": 1140.0999755859375,
       "entry_date": "2026-11-02",
-      "last_price": 1207.0999755859375
+      "last_price": 1222.0
     },
     "ECLERX": {
       "symbol": "ECLERX",
-      "quantity": 5,
-      "avg_price": 1578.0,
+      "quantity": 6,
+      "avg_price": 1570.6500040690105,
       "entry_date": "2026-11-02",
-      "last_price": 1502.800048828125
+      "last_price": 1533.9000244140625
     },
     "HEXT": {
       "symbol": "HEXT",
-      "quantity": 18,
-      "avg_price": 499.3999938964844,
-      "entry_date": "2026-11-02",
-      "last_price": 481.1499938964844
-    },
-    "JSWDULUX": {
-      "symbol": "JSWDULUX",
-      "quantity": 36,
-      "avg_price": 260.25,
-      "entry_date": "2026-11-02",
-      "last_price": 268.54998779296875
-    },
-    "ERIS": {
-      "symbol": "ERIS",
-      "quantity": 8,
-      "avg_price": 1177.699951171875,
-      "entry_date": "2026-11-02",
-      "last_price": 1261.5999755859375
-    },
-    "USHAMART": {
-      "symbol": "USHAMART",
       "quantity": 20,
-      "avg_price": 460.75,
+      "avg_price": 497.3999938964844,
       "entry_date": "2026-11-02",
-      "last_price": 451.8999938964844
+      "last_price": 479.3999938964844
     },
     "RITES": {
       "symbol": "RITES",
-      "quantity": 48,
-      "avg_price": 193.13999938964844,
+      "quantity": 53,
+      "avg_price": 192.39943277610922,
       "entry_date": "2026-11-02",
-      "last_price": 186.1199951171875
+      "last_price": 185.2899932861328
     },
     "RHIM": {
       "symbol": "RHIM",
-      "quantity": 26,
-      "avg_price": 355.6499938964844,
+      "quantity": 27,
+      "avg_price": 355.6870309335214,
       "entry_date": "2026-11-02",
-      "last_price": 348.3999938964844
-    },
-    "CLEAN": {
-      "symbol": "CLEAN",
-      "quantity": 14,
-      "avg_price": 658.7999877929688,
-      "entry_date": "2026-11-02",
-      "last_price": 670.75
+      "last_price": 356.6499938964844
     },
     "GROWW": {
       "symbol": "GROWW",
-      "quantity": 45,
+      "quantity": 44,
       "avg_price": 205.97999572753906,
       "entry_date": "2026-11-02",
-      "last_price": 224.44000244140625
+      "last_price": 226.1199951171875
     },
-    "RBLBANK": {
-      "symbol": "RBLBANK",
-      "quantity": 26,
-      "avg_price": 350.20001220703125,
-      "entry_date": "2026-11-02",
-      "last_price": 379.0
+    "OFSS": {
+      "symbol": "OFSS",
+      "quantity": 1,
+      "avg_price": 9761.0,
+      "entry_date": "2026-12-01",
+      "last_price": 9761.0
+    },
+    "KPRMILL": {
+      "symbol": "KPRMILL",
+      "quantity": 8,
+      "avg_price": 1196.300048828125,
+      "entry_date": "2026-12-01",
+      "last_price": 1196.300048828125
+    },
+    "THELEELA": {
+      "symbol": "THELEELA",
+      "quantity": 13,
+      "avg_price": 717.4500122070312,
+      "entry_date": "2026-12-01",
+      "last_price": 717.4500122070312
+    },
+    "LAURUSLABS": {
+      "symbol": "LAURUSLABS",
+      "quantity": 3,
+      "avg_price": 2571.39990234375,
+      "entry_date": "2026-12-01",
+      "last_price": 2571.39990234375
+    },
+    "LALPATHLAB": {
+      "symbol": "LALPATHLAB",
+      "quantity": 5,
+      "avg_price": 1990.800048828125,
+      "entry_date": "2026-12-01",
+      "last_price": 1990.800048828125
+    },
+    "ADANIPORTS": {
+      "symbol": "ADANIPORTS",
+      "quantity": 5,
+      "avg_price": 1904.0,
+      "entry_date": "2026-12-01",
+      "last_price": 1904.0
+    },
+    "ADANIPOWER": {
+      "symbol": "ADANIPOWER",
+      "quantity": 50,
+      "avg_price": 198.47000122070312,
+      "entry_date": "2026-12-01",
+      "last_price": 198.47000122070312
+    },
+    "ENGINERSIN": {
+      "symbol": "ENGINERSIN",
+      "quantity": 32,
+      "avg_price": 306.25,
+      "entry_date": "2026-12-01",
+      "last_price": 306.25
+    },
+    "TATASTEEL": {
+      "symbol": "TATASTEEL",
+      "quantity": 61,
+      "avg_price": 161.39999389648438,
+      "entry_date": "2026-12-01",
+      "last_price": 161.39999389648438
+    },
+    "NAVA": {
+      "symbol": "NAVA",
+      "quantity": 18,
+      "avg_price": 543.2000122070312,
+      "entry_date": "2026-12-01",
+      "last_price": 543.2000122070312
+    },
+    "HYUNDAI": {
+      "symbol": "HYUNDAI",
+      "quantity": 5,
+      "avg_price": 1958.0,
+      "entry_date": "2026-12-01",
+      "last_price": 1958.0
+    },
+    "JMFINANCIL": {
+      "symbol": "JMFINANCIL",
+      "quantity": 91,
+      "avg_price": 109.70999908447266,
+      "entry_date": "2026-12-01",
+      "last_price": 109.70999908447266
+    },
+    "SUNTV": {
+      "symbol": "SUNTV",
+      "quantity": 15,
+      "avg_price": 655.0,
+      "entry_date": "2026-12-01",
+      "last_price": 655.0
+    },
+    "IRCTC": {
+      "symbol": "IRCTC",
+      "quantity": 22,
+      "avg_price": 447.5,
+      "entry_date": "2026-12-01",
+      "last_price": 447.5
+    },
+    "HCLTECH": {
+      "symbol": "HCLTECH",
+      "quantity": 7,
+      "avg_price": 1395.0,
+      "entry_date": "2026-12-01",
+      "last_price": 1395.0
+    },
+    "RADICO": {
+      "symbol": "RADICO",
+      "quantity": 2,
+      "avg_price": 4590.0,
+      "entry_date": "2026-12-01",
+      "last_price": 4590.0
+    },
+    "CRISIL": {
+      "symbol": "CRISIL",
+      "quantity": 2,
+      "avg_price": 3899.89990234375,
+      "entry_date": "2026-12-01",
+      "last_price": 3899.89990234375
+    },
+    "SPLPETRO": {
+      "symbol": "SPLPETRO",
+      "quantity": 14,
+      "avg_price": 683.75,
+      "entry_date": "2026-12-01",
+      "last_price": 683.75
     }
   },
   "fills": [
@@ -3676,6 +3676,670 @@
       "quantity": 26,
       "price": 350.20001220703125,
       "costs": 15.35342551037915
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "ITC",
+      "side": "SELL",
+      "quantity": 2,
+      "price": 303.5,
+      "costs": 0.932489182
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "TATAINVEST",
+      "side": "SELL",
+      "quantity": 2,
+      "price": 636.3499755859375,
+      "costs": 1.9551547551889652
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "ABSLAMC",
+      "side": "SELL",
+      "quantity": 1,
+      "price": 917.75,
+      "costs": 1.4098714114999997
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "MMTC",
+      "side": "SELL",
+      "quantity": 180,
+      "price": 51.849998474121094,
+      "costs": 14.337596836062927
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "NATCOPHARM",
+      "side": "SELL",
+      "quantity": 12,
+      "price": 804.75,
+      "costs": 14.835334482
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "DELHIVERY",
+      "side": "SELL",
+      "quantity": 1,
+      "price": 458.79998779296875,
+      "costs": 0.7048204700472412
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "IGIL",
+      "side": "SELL",
+      "quantity": 3,
+      "price": 493.75,
+      "costs": 2.2755347625
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "HONASA",
+      "side": "SELL",
+      "quantity": 2,
+      "price": 538.9000244140625,
+      "costs": 1.6557444578110352
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "ANTHEM",
+      "side": "SELL",
+      "quantity": 2,
+      "price": 1015.2999877929688,
+      "costs": 3.119460478094482
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "JSWCEMENT",
+      "side": "SELL",
+      "quantity": 2,
+      "price": 131.75,
+      "costs": 0.40479555100000003
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "UCOBANK",
+      "side": "SELL",
+      "quantity": 15,
+      "price": 24.719999313354492,
+      "costs": 0.5696325849773599
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "INDIANB",
+      "side": "SELL",
+      "quantity": 1,
+      "price": 921.0,
+      "costs": 1.4148641459999998
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "BANKINDIA",
+      "side": "SELL",
+      "quantity": 70,
+      "price": 164.86000061035156,
+      "costs": 17.728355350834658
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "DLF",
+      "side": "SELL",
+      "quantity": 1,
+      "price": 794.9000244140625,
+      "costs": 1.2211460849055176
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "INDGN",
+      "side": "SELL",
+      "quantity": 1,
+      "price": 671.5499877929688,
+      "costs": 1.0316525515472412
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "PNB",
+      "side": "SELL",
+      "quantity": 78,
+      "price": 149.8300018310547,
+      "costs": 17.953474062647278
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "SBIN",
+      "side": "SELL",
+      "quantity": 1,
+      "price": 1133.5,
+      "costs": 1.741312171
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "GMDCLTD",
+      "side": "SELL",
+      "quantity": 22,
+      "price": 459.20001220703125,
+      "costs": 15.51956995496069
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "BEL",
+      "side": "SELL",
+      "quantity": 1,
+      "price": 417.5,
+      "costs": 0.641374355
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "YESBANK",
+      "side": "SELL",
+      "quantity": 48,
+      "price": 17.6200008392334,
+      "costs": 1.2992785636441038
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "BHEL",
+      "side": "SELL",
+      "quantity": 1,
+      "price": 446.5,
+      "costs": 0.685924909
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "HDFCBANK",
+      "side": "SELL",
+      "quantity": 13,
+      "price": 858.1500244140625,
+      "costs": 17.13806093227173
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "CDSL",
+      "side": "SELL",
+      "quantity": 7,
+      "price": 1425.0,
+      "costs": 15.32385435
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "CCL",
+      "side": "SELL",
+      "quantity": 10,
+      "price": 928.7999877929688,
+      "costs": 14.268466900472413
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "OBEROIRLTY",
+      "side": "SELL",
+      "quantity": 5,
+      "price": 1955.5,
+      "costs": 15.020449715
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "ABB",
+      "side": "SELL",
+      "quantity": 1,
+      "price": 7450.0,
+      "costs": 11.444883700000002
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "CEATLTD",
+      "side": "SELL",
+      "quantity": 2,
+      "price": 3534.5,
+      "costs": 10.859581594
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "RECLTD",
+      "side": "SELL",
+      "quantity": 33,
+      "price": 295.0,
+      "costs": 14.955160109999998
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "ELGIEQUIP",
+      "side": "SELL",
+      "quantity": 17,
+      "price": 561.4500122070312,
+      "costs": 14.662739809696898
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "JSWDULUX",
+      "side": "SELL",
+      "quantity": 36,
+      "price": 271.20001220703125,
+      "costs": 14.998482358299317
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "ERIS",
+      "side": "SELL",
+      "quantity": 8,
+      "price": 1297.9000244140625,
+      "costs": 15.950942103244142
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "USHAMART",
+      "side": "SELL",
+      "quantity": 20,
+      "price": 450.54998779296875,
+      "costs": 13.842932110944826
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "CLEAN",
+      "side": "SELL",
+      "quantity": 14,
+      "price": 668.2000122070312,
+      "costs": 14.371087247338625
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "GROWW",
+      "side": "SELL",
+      "quantity": 1,
+      "price": 226.1199951171875,
+      "costs": 0.34737141561889645
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "RBLBANK",
+      "side": "SELL",
+      "quantity": 26,
+      "price": 395.1000061035156,
+      "costs": 15.781035451385863
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "SCI",
+      "side": "BUY",
+      "quantity": 4,
+      "price": 248.8800048828125,
+      "costs": 1.6786717404541016
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "OFSS",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 9761.0,
+      "costs": 16.459251985999998
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "IOB",
+      "side": "BUY",
+      "quantity": 2,
+      "price": 30.729999542236328,
+      "costs": 0.10363544841621398
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "CAPLIPOINT",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 2033.800048828125,
+      "costs": 3.4294465211352536
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "NAM-INDIA",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 952.0,
+      "costs": 1.605287152
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "HINDZINC",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 544.5999755859375,
+      "costs": 0.9183186384323732
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "NATIONALUM",
+      "side": "BUY",
+      "quantity": 3,
+      "price": 304.54998779296875,
+      "costs": 1.5406203231485593
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "VEDL",
+      "side": "BUY",
+      "quantity": 3,
+      "price": 238.89999389648438,
+      "costs": 1.2085181433242798
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "CHENNPETRO",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 1270.9000244140625,
+      "costs": 2.1430246645676267
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "HINDCOPPER",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 405.3999938964844,
+      "costs": 0.6835960101080933
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "IOC",
+      "side": "BUY",
+      "quantity": 2,
+      "price": 141.13999938964844,
+      "costs": 0.4759878732216186
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "IEX",
+      "side": "BUY",
+      "quantity": 4,
+      "price": 110.05000305175781,
+      "costs": 0.7422767057838134
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "CONCORDBIO",
+      "side": "BUY",
+      "quantity": 2,
+      "price": 570.0,
+      "costs": 1.9222976399999998
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "IDBI",
+      "side": "BUY",
+      "quantity": 10,
+      "price": 75.87000274658203,
+      "costs": 1.2793397125135801
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "KPRMILL",
+      "side": "BUY",
+      "quantity": 8,
+      "price": 1196.300048828125,
+      "costs": 16.13785796908203
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "NLCINDIA",
+      "side": "BUY",
+      "quantity": 2,
+      "price": 230.74000549316406,
+      "costs": 0.778159593005432
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "THELEELA",
+      "side": "BUY",
+      "quantity": 13,
+      "price": 717.4500122070312,
+      "costs": 15.727177235689577
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "POWERGRID",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 266.0,
+      "costs": 0.44853611600000004
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "LAURUSLABS",
+      "side": "BUY",
+      "quantity": 3,
+      "price": 2571.39990234375,
+      "costs": 13.007884115188476
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "NMDC",
+      "side": "BUY",
+      "quantity": 8,
+      "price": 68.25,
+      "costs": 0.9206793960000001
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "SAIL",
+      "side": "BUY",
+      "quantity": 5,
+      "price": 161.64999389648438,
+      "costs": 1.3628921130404663
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "LALPATHLAB",
+      "side": "BUY",
+      "quantity": 5,
+      "price": 1990.800048828125,
+      "costs": 16.78469401567627
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "ADANIPORTS",
+      "side": "BUY",
+      "quantity": 5,
+      "price": 1904.0,
+      "costs": 16.052871519999997
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "ADANIPOWER",
+      "side": "BUY",
+      "quantity": 50,
+      "price": 198.47000122070312,
+      "costs": 16.733263813919066
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "COALINDIA",
+      "side": "BUY",
+      "quantity": 2,
+      "price": 392.1000061035156,
+      "costs": 1.3223384497838138
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "ENGINERSIN",
+      "side": "BUY",
+      "quantity": 32,
+      "price": 306.25,
+      "costs": 16.5250148
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "IPCALAB",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 1820.0999755859375,
+      "costs": 3.069099901432373
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "TATASTEEL",
+      "side": "BUY",
+      "quantity": 61,
+      "price": 161.39999389648438,
+      "costs": 16.601568832593692
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "HBLENGINE",
+      "side": "BUY",
+      "quantity": 2,
+      "price": 737.2999877929688,
+      "costs": 2.486508818432373
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "RHIM",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 356.6499938964844,
+      "costs": 0.6013924926080932
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "DCMSHRIRAM",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 902.4500122070312,
+      "costs": 1.5217346742838136
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "RITES",
+      "side": "BUY",
+      "quantity": 5,
+      "price": 185.2899932861328,
+      "costs": 1.562204021094513
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "NAVA",
+      "side": "BUY",
+      "quantity": 18,
+      "price": 543.2000122070312,
+      "costs": 16.48724370810864
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "HYUNDAI",
+      "side": "BUY",
+      "quantity": 5,
+      "price": 1958.0,
+      "costs": 16.50815254
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "JMFINANCIL",
+      "side": "BUY",
+      "quantity": 91,
+      "price": 109.70999908447266,
+      "costs": 16.834622615375473
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "WIPRO",
+      "side": "BUY",
+      "quantity": 4,
+      "price": 193.02000427246094,
+      "costs": 1.301901398897339
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "HEXT",
+      "side": "BUY",
+      "quantity": 2,
+      "price": 479.3999938964844,
+      "costs": 1.6167534682161866
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "SUNTV",
+      "side": "BUY",
+      "quantity": 15,
+      "price": 655.0,
+      "costs": 16.56717045
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "INDUSTOWER",
+      "side": "BUY",
+      "quantity": 2,
+      "price": 378.0,
+      "costs": 1.2747868559999997
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "IRCTC",
+      "side": "BUY",
+      "quantity": 22,
+      "price": 447.5,
+      "costs": 16.600894970000002
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "HCLTECH",
+      "side": "BUY",
+      "quantity": 7,
+      "price": 1395.0,
+      "costs": 16.465996890000003
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "ECLERX",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 1533.9000244140625,
+      "costs": 2.5865021025676262
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "JPPOWER",
+      "side": "BUY",
+      "quantity": 61,
+      "price": 13.039999961853027,
+      "costs": 1.3412916055162103
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "AIAENG",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 3299.39990234375,
+      "costs": 5.563533899729491
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "RADICO",
+      "side": "BUY",
+      "quantity": 2,
+      "price": 4590.0,
+      "costs": 15.479554680000001
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "CRISIL",
+      "side": "BUY",
+      "quantity": 2,
+      "price": 3899.89990234375,
+      "costs": 13.152225225458983
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "SPLPETRO",
+      "side": "BUY",
+      "quantity": 14,
+      "price": 683.75,
+      "costs": 16.141398385000002
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "NTPC",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 325.0,
+      "costs": 0.5480234500000001
     }
   ],
   "nav_history": [
@@ -4302,6 +4966,18 @@
       "nav": 998608.9063578331,
       "cash": 134874.85566813583,
       "n_positions": 95
+    },
+    {
+      "date": "2026-12-01",
+      "nav": 1004067.528030245,
+      "cash": 125030.55031284543,
+      "n_positions": 95
+    },
+    {
+      "date": "2026-12-02",
+      "nav": 999241.4697550222,
+      "cash": 125030.55031284543,
+      "n_positions": 95
     }
   ],
   "rebalance_dates": [
@@ -4309,6 +4985,7 @@
     "2026-08-03",
     "2026-09-01",
     "2026-10-01",
-    "2026-11-02"
+    "2026-11-02",
+    "2026-12-01"
   ]
 }

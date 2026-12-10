@@ -7,42 +7,42 @@
       "quantity": 40,
       "avg_price": 293.99906504013956,
       "entry_date": "2026-07-01",
-      "last_price": 248.47999572753906
+      "last_price": 253.08999633789062
     },
     "ZFCVINDIA": {
       "symbol": "ZFCVINDIA",
       "quantity": 4,
       "avg_price": 2375.2249755859375,
       "entry_date": "2026-07-01",
-      "last_price": 2134.199951171875
+      "last_price": 2071.300048828125
     },
     "IOB": {
       "symbol": "IOB",
       "quantity": 324,
       "avg_price": 34.08949173515531,
       "entry_date": "2026-07-01",
-      "last_price": 29.940000534057617
+      "last_price": 30.649999618530273
     },
     "ITC": {
       "symbol": "ITC",
       "quantity": 32,
       "avg_price": 287.9864798880912,
       "entry_date": "2026-07-01",
-      "last_price": 304.5
+      "last_price": 300.5
     },
     "JSWSTEEL": {
       "symbol": "JSWSTEEL",
       "quantity": 7,
       "avg_price": 1223.800048828125,
       "entry_date": "2026-07-01",
-      "last_price": 1346.9000244140625
+      "last_price": 1358.5999755859375
     },
     "LUPIN": {
       "symbol": "LUPIN",
       "quantity": 4,
       "avg_price": 2399.60009765625,
       "entry_date": "2026-07-01",
-      "last_price": 2115.800048828125
+      "last_price": 2124.0
     },
     "HBLENGINE": {
       "symbol": "HBLENGINE",
@@ -63,21 +63,21 @@
       "quantity": 15,
       "avg_price": 649.7106525196749,
       "entry_date": "2026-07-01",
-      "last_price": 613.5999755859375
+      "last_price": 629.9500122070312
     },
     "NATIONALUM": {
       "symbol": "NATIONALUM",
       "quantity": 32,
       "avg_price": 330.6156234741211,
       "entry_date": "2026-07-01",
-      "last_price": 305.8500061035156
+      "last_price": 307.45001220703125
     },
     "INFY": {
       "symbol": "INFY",
       "quantity": 8,
       "avg_price": 1038.6333550347222,
       "entry_date": "2026-07-01",
-      "last_price": 1221.9000244140625
+      "last_price": 1252.800048828125
     },
     "ACUTAAS": {
       "symbol": "ACUTAAS",
@@ -91,42 +91,42 @@
       "quantity": 3,
       "avg_price": 2068.10009765625,
       "entry_date": "2026-07-01",
-      "last_price": 2664.60009765625
+      "last_price": 2693.0
     },
     "VEDL": {
       "symbol": "VEDL",
       "quantity": 41,
       "avg_price": 272.5341514029154,
       "entry_date": "2026-07-01",
-      "last_price": 246.0
+      "last_price": 243.0
     },
     "HINDZINC": {
       "symbol": "HINDZINC",
       "quantity": 18,
       "avg_price": 529.5833435058594,
       "entry_date": "2026-07-01",
-      "last_price": 552.7999877929688
+      "last_price": 556.0
     },
     "NAM-INDIA": {
       "symbol": "NAM-INDIA",
       "quantity": 10,
       "avg_price": 1171.8599609375,
       "entry_date": "2026-07-01",
-      "last_price": 977.5499877929688
+      "last_price": 1007.3499755859375
     },
     "ABSLAMC": {
       "symbol": "ABSLAMC",
       "quantity": 10,
       "avg_price": 1104.4909446022727,
       "entry_date": "2026-07-01",
-      "last_price": 897.9000244140625
+      "last_price": 870.1500244140625
     },
     "MCX": {
       "symbol": "MCX",
       "quantity": 2,
       "avg_price": 2923.199951171875,
       "entry_date": "2026-07-01",
-      "last_price": 4072.0
+      "last_price": 4146.89990234375
     },
     "CUMMINSIND": {
       "symbol": "CUMMINSIND",
@@ -147,7 +147,7 @@
       "quantity": 21,
       "avg_price": 494.53748830159503,
       "entry_date": "2026-07-01",
-      "last_price": 463.8999938964844
+      "last_price": 467.1000061035156
     },
     "HDFCAMC": {
       "symbol": "HDFCAMC",
@@ -161,14 +161,14 @@
       "quantity": 2,
       "avg_price": 3482.4000651041665,
       "entry_date": "2026-07-01",
-      "last_price": 4071.0
+      "last_price": 4180.0
     },
     "IGIL": {
       "symbol": "IGIL",
       "quantity": 20,
       "avg_price": 357.9350067138672,
       "entry_date": "2026-07-01",
-      "last_price": 486.1499938964844
+      "last_price": 487.3500061035156
     },
     "HONASA": {
       "symbol": "HONASA",
@@ -182,35 +182,35 @@
       "quantity": 9,
       "avg_price": 779.5817982066761,
       "entry_date": "2026-07-01",
-      "last_price": 1101.5999755859375
+      "last_price": 1041.800048828125
     },
     "POWERGRID": {
       "symbol": "POWERGRID",
       "quantity": 37,
       "avg_price": 285.91177036015114,
       "entry_date": "2026-07-01",
-      "last_price": 265.29998779296875
+      "last_price": 269.0
     },
     "JSWCEMENT": {
       "symbol": "JSWCEMENT",
       "quantity": 75,
       "avg_price": 133.7952369867369,
       "entry_date": "2026-07-01",
-      "last_price": 127.7699966430664
+      "last_price": 126.80000305175781
     },
     "GLAXO": {
       "symbol": "GLAXO",
       "quantity": 3,
       "avg_price": 2415.800048828125,
       "entry_date": "2026-07-01",
-      "last_price": 2980.10009765625
+      "last_price": 2899.10009765625
     },
     "CARTRADE": {
       "symbol": "CARTRADE",
       "quantity": 3,
       "avg_price": 2742.0,
       "entry_date": "2026-07-01",
-      "last_price": 2507.699951171875
+      "last_price": 2599.39990234375
     },
     "SCHAEFFLER": {
       "symbol": "SCHAEFFLER",
@@ -231,35 +231,35 @@
       "quantity": 51,
       "avg_price": 175.08080771215813,
       "entry_date": "2026-07-01",
-      "last_price": 200.89999389648438
+      "last_price": 204.2899932861328
     },
     "UCOBANK": {
       "symbol": "UCOBANK",
       "quantity": 403,
       "avg_price": 26.83665032820268,
       "entry_date": "2026-07-01",
-      "last_price": 24.049999237060547
+      "last_price": 23.8700008392334
     },
     "IDBI": {
       "symbol": "IDBI",
       "quantity": 131,
       "avg_price": 83.25580474620557,
       "entry_date": "2026-07-01",
-      "last_price": 76.0999984741211
+      "last_price": 75.79000091552734
     },
     "HEROMOTOCO": {
       "symbol": "HEROMOTOCO",
       "quantity": 1,
       "avg_price": 4867.10009765625,
       "entry_date": "2026-07-01",
-      "last_price": 5360.0
+      "last_price": 5435.0
     },
     "EICHERMOT": {
       "symbol": "EICHERMOT",
       "quantity": 1,
       "avg_price": 7250.0,
       "entry_date": "2026-07-01",
-      "last_price": 8172.0
+      "last_price": 8229.0
     },
     "INDIANB": {
       "symbol": "INDIANB",
@@ -280,14 +280,14 @@
       "quantity": 13,
       "avg_price": 785.9643031529018,
       "entry_date": "2026-07-01",
-      "last_price": 727.7999877929688
+      "last_price": 736.4000244140625
     },
     "DLF": {
       "symbol": "DLF",
       "quantity": 12,
       "avg_price": 658.2000122070312,
       "entry_date": "2026-07-01",
-      "last_price": 801.0499877929688
+      "last_price": 788.0
     },
     "INDGN": {
       "symbol": "INDGN",
@@ -301,21 +301,21 @@
       "quantity": 7,
       "avg_price": 1443.17138671875,
       "entry_date": "2026-07-01",
-      "last_price": 1290.0
+      "last_price": 1297.0
     },
     "NLCINDIA": {
       "symbol": "NLCINDIA",
       "quantity": 43,
       "avg_price": 298.25604673873545,
       "entry_date": "2026-07-01",
-      "last_price": 227.57000732421875
+      "last_price": 230.27000427246094
     },
     "CYIENT": {
       "symbol": "CYIENT",
       "quantity": 8,
       "avg_price": 879.4500122070312,
       "entry_date": "2026-07-01",
-      "last_price": 1320.4000244140625
+      "last_price": 1462.0999755859375
     },
     "SAIL": {
       "symbol": "SAIL",
@@ -329,21 +329,21 @@
       "quantity": 8,
       "avg_price": 1042.2399780273438,
       "entry_date": "2026-07-01",
-      "last_price": 1129.800048828125
+      "last_price": 1132.5
     },
     "COALINDIA": {
       "symbol": "COALINDIA",
       "quantity": 25,
       "avg_price": 432.3671626790364,
       "entry_date": "2026-07-01",
-      "last_price": 390.5
+      "last_price": 389.20001220703125
     },
     "AJANTPHARM": {
       "symbol": "AJANTPHARM",
       "quantity": 2,
       "avg_price": 3345.300048828125,
       "entry_date": "2026-07-01",
-      "last_price": 3350.89990234375
+      "last_price": 3265.39990234375
     },
     "AIAENG": {
       "symbol": "AIAENG",
@@ -364,21 +364,21 @@
       "quantity": 23,
       "avg_price": 438.92173966117525,
       "entry_date": "2026-07-01",
-      "last_price": 424.79998779296875
+      "last_price": 421.6000061035156
     },
     "BEL": {
       "symbol": "BEL",
       "quantity": 23,
       "avg_price": 412.9376689941406,
       "entry_date": "2026-07-01",
-      "last_price": 420.8999938964844
+      "last_price": 411.70001220703125
     },
     "IEX": {
       "symbol": "IEX",
       "quantity": 90,
       "avg_price": 120.92131444958672,
       "entry_date": "2026-07-01",
-      "last_price": 109.33000183105469
+      "last_price": 110.69000244140625
     },
     "TRAVELFOOD": {
       "symbol": "TRAVELFOOD",
@@ -399,49 +399,49 @@
       "quantity": 566,
       "avg_price": 21.856872974855502,
       "entry_date": "2026-07-01",
-      "last_price": 17.510000228881836
+      "last_price": 18.290000915527344
     },
     "BHEL": {
       "symbol": "BHEL",
       "quantity": 22,
       "avg_price": 401.8652290675951,
       "entry_date": "2026-07-01",
-      "last_price": 433.95001220703125
+      "last_price": 428.75
     },
     "INDUSTOWER": {
       "symbol": "INDUSTOWER",
       "quantity": 26,
       "avg_price": 383.1390532544379,
       "entry_date": "2026-07-01",
-      "last_price": 382.8500061035156
+      "last_price": 376.29998779296875
     },
     "BSE": {
       "symbol": "BSE",
       "quantity": 2,
       "avg_price": 3612.4666341145835,
       "entry_date": "2026-07-01",
-      "last_price": 4078.89990234375
+      "last_price": 4114.5
     },
     "HAL": {
       "symbol": "HAL",
       "quantity": 1,
       "avg_price": 4780.0,
       "entry_date": "2026-09-01",
-      "last_price": 5445.0
+      "last_price": 5438.0
     },
     "HINDCOPPER": {
       "symbol": "HINDCOPPER",
       "quantity": 24,
       "avg_price": 499.2916742960612,
       "entry_date": "2026-09-01",
-      "last_price": 407.6499938964844
+      "last_price": 402.6000061035156
     },
     "ICICIBANK": {
       "symbol": "ICICIBANK",
       "quantity": 6,
       "avg_price": 1426.5,
       "entry_date": "2026-09-01",
-      "last_price": 1652.199951171875
+      "last_price": 1665.300048828125
     },
     "JPPOWER": {
       "symbol": "JPPOWER",
@@ -469,7 +469,7 @@
       "quantity": 146,
       "avg_price": 73.13561436901354,
       "entry_date": "2026-10-01",
-      "last_price": 67.80000305175781
+      "last_price": 67.5
     },
     "IPCALAB": {
       "symbol": "IPCALAB",
@@ -483,7 +483,7 @@
       "quantity": 70,
       "avg_price": 130.80399998256138,
       "entry_date": "2026-10-01",
-      "last_price": 145.0
+      "last_price": 148.75999450683594
     },
     "LTM": {
       "symbol": "LTM",
@@ -497,14 +497,14 @@
       "quantity": 1,
       "avg_price": 5073.0,
       "entry_date": "2026-11-02",
-      "last_price": 5018.5
+      "last_price": 5020.5
     },
     "FINCABLES": {
       "symbol": "FINCABLES",
       "quantity": 8,
       "avg_price": 1140.0999755859375,
       "entry_date": "2026-11-02",
-      "last_price": 1208.4000244140625
+      "last_price": 1198.4000244140625
     },
     "ECLERX": {
       "symbol": "ECLERX",
@@ -518,21 +518,21 @@
       "quantity": 20,
       "avg_price": 497.3999938964844,
       "entry_date": "2026-11-02",
-      "last_price": 476.75
+      "last_price": 511.1499938964844
     },
     "RITES": {
       "symbol": "RITES",
       "quantity": 53,
       "avg_price": 192.39943277610922,
       "entry_date": "2026-11-02",
-      "last_price": 183.00999450683594
+      "last_price": 181.92999267578125
     },
     "RHIM": {
       "symbol": "RHIM",
       "quantity": 27,
       "avg_price": 355.6870309335214,
       "entry_date": "2026-11-02",
-      "last_price": 354.5
+      "last_price": 344.8999938964844
     },
     "GROWW": {
       "symbol": "GROWW",
@@ -553,7 +553,7 @@
       "quantity": 8,
       "avg_price": 1196.300048828125,
       "entry_date": "2026-12-01",
-      "last_price": 1217.300048828125
+      "last_price": 1233.5999755859375
     },
     "THELEELA": {
       "symbol": "THELEELA",
@@ -581,28 +581,28 @@
       "quantity": 5,
       "avg_price": 1904.0,
       "entry_date": "2026-12-01",
-      "last_price": 1922.5
+      "last_price": 1909.0
     },
     "ADANIPOWER": {
       "symbol": "ADANIPOWER",
       "quantity": 50,
       "avg_price": 198.47000122070312,
       "entry_date": "2026-12-01",
-      "last_price": 197.75999450683594
+      "last_price": 185.6999969482422
     },
     "ENGINERSIN": {
       "symbol": "ENGINERSIN",
       "quantity": 32,
       "avg_price": 306.25,
       "entry_date": "2026-12-01",
-      "last_price": 302.1000061035156
+      "last_price": 318.1499938964844
     },
     "TATASTEEL": {
       "symbol": "TATASTEEL",
       "quantity": 61,
       "avg_price": 161.39999389648438,
       "entry_date": "2026-12-01",
-      "last_price": 162.5
+      "last_price": 163.75
     },
     "NAVA": {
       "symbol": "NAVA",
@@ -616,7 +616,7 @@
       "quantity": 5,
       "avg_price": 1958.0,
       "entry_date": "2026-12-01",
-      "last_price": 1930.0
+      "last_price": 1942.199951171875
     },
     "JMFINANCIL": {
       "symbol": "JMFINANCIL",
@@ -637,14 +637,14 @@
       "quantity": 22,
       "avg_price": 447.5,
       "entry_date": "2026-12-01",
-      "last_price": 445.6499938964844
+      "last_price": 442.70001220703125
     },
     "HCLTECH": {
       "symbol": "HCLTECH",
       "quantity": 7,
       "avg_price": 1395.0,
       "entry_date": "2026-12-01",
-      "last_price": 1512.0
+      "last_price": 1604.5999755859375
     },
     "RADICO": {
       "symbol": "RADICO",
@@ -5000,6 +5000,12 @@
     {
       "date": "2026-12-08",
       "nav": 1006438.3793095037,
+      "cash": 125030.55031284543,
+      "n_positions": 95
+    },
+    {
+      "date": "2026-12-09",
+      "nav": 1009675.2518700048,
       "cash": 125030.55031284543,
       "n_positions": 95
     }
